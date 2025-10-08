@@ -1,0 +1,7 @@
+git clone <your-repo-url>
+cd ShoppingApp
+
+
+npm install @react-navigation/native @react-navigation/native-stack  @react-navigation/bottom-tabs
+
+npm start
